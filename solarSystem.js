@@ -210,7 +210,7 @@ const system = {
 
 // 3. Console.log the sum of the number of satellites of Jupiter, Saturn, Uranus, and Neptune (131)
            let totalSatellites = parseInt(system.jupiter.satellites )+ system.saturn.satellites +system.uranus.satellites + system.neptune.satellites;
-           console.log("3.total number of Satellites",totalSatellites);
+           console.log("3.Total number of Satellites",totalSatellites);
 
 
 // 4. Write a conditional that checks if Mercury's radiusp is a string (remember the typeof command). If Mercury's radiusp is a string, change the value to be the same as its radiuse value. (radiusp is radius at the poles, radiuse is radius at the equator).
@@ -220,7 +220,7 @@ const system = {
 
 
 // 5. Console.log Mercury's radiusp (should be 2439, not 'same').
-            console.log("5. Mercury's radiusp",system.mercury.radiuse);
+            console.log("5. Mercury's radiusp ",system.mercury.radiuse);
 
 
 // 6. Find the difference between Jupiter's momentum and Pluto's momentum. (To get momentum, you'll want the product of velocity and mass).
